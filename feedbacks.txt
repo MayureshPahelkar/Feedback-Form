@@ -1,0 +1,17 @@
+Name: Mayuresh Pahelkar
+Email: mayur123@gmail.com
+Feedback: The website design is clean, modern, and very easy to navigate. I really liked how smoothly the form works and how quickly it processes the feedback. The overall layout feels professional and beginner-friendly at the same time. It would be great to see more features added in future updates, as the current setup is already impressive. I had no issues using the form and everything worked perfectly. Great work — this project is very helpful for learning PHP concepts!
+------------------------
+Name: Mayuresh Pahelkar
+Email: mayur123@gmail.com
+Feedback: The website design is clean, modern, and very easy to navigate. I really liked how smoothly the form works and how quickly it processes the feedback. The overall layout feels professional and beginner-friendly at the same time. It would be great to see more features added in future updates, as the current setup is already impressive. I had no issues using the form and everything worked perfectly. Great work — this project is very helpful for learning PHP concepts!
+------------------------
+Name: Kiran Sawant
+Email: kiran123@gmail.com
+Feedback: The feedback form is simple yet effective and works without any confusion. The inputs are well-organized and the styling makes it look neat and user-friendly. Submitting responses was smooth and I received confirmation instantly, which is a nice touch. It’s also useful that the project runs without a database, making it perfect for beginners. Overall, a very thoughtful and practical project that demonstrates good understanding of HTML, CSS, and PHP!
+------------------------
+Name: Ganesh Mahind
+Email: ganesh678@gmail.com
+Feedback: The website design is clean, modern, and very easy to navigate. I really liked how smoothly the form works and how quickly it processes the feedback. The overall layout feels professional and beginner-friendly at the same time. It would be great to see more features added in future updates, as the current setup is already impressive. I had no issues using the form and everything worked perfectly. Great work — this project is very helpful for learning PHP concepts!
+------------------------
+    ------------------------------------------
